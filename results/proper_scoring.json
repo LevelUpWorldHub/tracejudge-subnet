@@ -1,0 +1,72 @@
+{
+ "kind": "EXACT (analytic expectation)",
+ "skill": 0.8,
+ "rows": [
+  {
+   "T": 0.1,
+   "reported_top_prob": 0.9999999999515483,
+   "brier_score": 0.8000000000129205,
+   "linear_score": 0.7999999999644688,
+   "accuracy_score": 0.8
+  },
+  {
+   "T": 0.25,
+   "reported_top_prob": 0.9998553450021697,
+   "brier_score": 0.8000385607160425,
+   "linear_score": 0.7998939196682577,
+   "accuracy_score": 0.8
+  },
+  {
+   "T": 0.5,
+   "reported_top_prob": 0.9795918367346937,
+   "brier_score": 0.8051645147855061,
+   "linear_score": 0.7850340136054421,
+   "accuracy_score": 0.8
+  },
+  {
+   "T": 0.75,
+   "reported_top_prob": 0.9015526519190403,
+   "brier_score": 0.8197913725921402,
+   "linear_score": 0.7278052780739629,
+   "accuracy_score": 0.8
+  },
+  {
+   "T": 1.0,
+   "reported_top_prob": 0.8,
+   "brier_score": 0.8266666666666667,
+   "linear_score": 0.6533333333333334,
+   "accuracy_score": 0.8
+  },
+  {
+   "T": 1.5,
+   "reported_top_prob": 0.6359878341047968,
+   "brier_score": 0.8087333396255763,
+   "linear_score": 0.5330577450101843,
+   "accuracy_score": 0.8
+  },
+  {
+   "T": 2.0,
+   "reported_top_prob": 0.5358983848622454,
+   "brier_score": 0.7801668912544196,
+   "linear_score": 0.45965881556564664,
+   "accuracy_score": 0.8
+  },
+  {
+   "T": 4.0,
+   "reported_top_prob": 0.382869661276773,
+   "brier_score": 0.7106681870110972,
+   "linear_score": 0.34743775160296686,
+   "accuracy_score": 0.8
+  },
+  {
+   "T": 10.0,
+   "reported_top_prob": 0.2994073448039579,
+   "brier_score": 0.6596046623758511,
+   "linear_score": 0.2862320528562358,
+   "accuracy_score": 0.8
+  }
+ ],
+ "argmax_T_brier": 1.0,
+ "argmax_T_linear": 0.1,
+ "note": "T<1 = overconfident, T>1 = underconfident. Brier (proper) peaks at the honest T=1; the linear score p[y] (improper) rewards maximal overconfidence; accuracy ignores confidence entirely."
+}

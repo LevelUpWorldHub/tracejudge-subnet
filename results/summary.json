@@ -1,0 +1,230 @@
+{
+ "label": "SIMULATED: synthetic trajectories (labels known by construction), local pure-python chain with Yuma Consensus re-implemented from public docs. No testnet, no TAO, no wallets, no LLM/API calls.",
+ "headline": [
+  {
+   "label": "of miner emission goes to trivial strategies (random / prior / always-benign) under the v1 reward curve; 29.8% under a linear curve",
+   "value": "0.0%"
+  },
+  {
+   "label": "Spearman rank correlation between validator score and emission across 8 honest strategies (v1 curve)",
+   "value": "0.93"
+  },
+  {
+   "label": "a validator cartel's worthless miner gets with 45% of stake (clipped by Yuma); with 55% it gets 34.7%",
+   "value": "0.0%"
+  },
+  {
+   "label": "copier's dividends per stake vs honest validators with commit-reveal OFF and changing miners (drift 0.2); period 3 \u2192 0.84\u00d7",
+   "value": "1.23\u00d7"
+  },
+  {
+   "label": "Sybil operator's share with 4 hotkeys + 5% noise, despite duplicate detection (one hotkey: 57.2%)",
+   "value": "84.8%"
+  },
+  {
+   "label": "reference miner accuracy on an unseen generator family (in-family: 100.0%)",
+   "value": "28.5%"
+  }
+ ],
+ "verdict": "The core mechanism works in simulation: a strictly proper Brier reward makes honest calibrated reporting optimal, the prior-baseline excess-squared curve sends trivial strategies exactly zero, and Yuma clipping neutralises any validator cartel below \u03ba = 50% of stake. But several defences in the Checkpoint-1 draft don't hold up. Zeroing byte-identical answers lets a copier wipe out its victim. Answer dedupe is evaded by small noise and punishes honest models that converge. Perturbation stops exact memorisation but not near-duplicate lookup. Commit-reveal does little while miner quality is static. And the synthetic generator is learnable to 100% in-family while the learned model falls below chance on an unseen family. v1 keeps what worked, replaces what didn't (miner-side btauth allowlists, burn as the Sybil cost, pool refresh plus hidden generator families, a continuously moving task), and states what remains open.",
+ "design_changes": [
+  {
+   "draft": "Byte-identical responses to the same query score 0 for all copies",
+   "v1": "Per-miner salted variants; miners answer only btauth-signed requests from validator hotkeys; answer-similarity is a monitoring signal, not a penalty",
+   "evidence": "Draft rule: victim's share 0.0% (griefed), copier 0.0%. v1: victim 73.4%, copier 0.0%. Independent honest twins were flagged as duplicates in 43.9% of rounds."
+  },
+  {
+   "draft": "Perturbation with a per-round salt makes a leaked pool useless",
+   "v1": "Perturbation plus continuous pool refresh, with generator families held out from the public dev split",
+   "evidence": "With a fully leaked pool and perturbation on: exact memoriser 0.0%, fuzzy memoriser 51.2%; refreshing 10% per epoch cut the fuzzy memoriser to 36.2%."
+  },
+  {
+   "draft": "Convex rank-weighted reward curve (unspecified)",
+   "v1": "w \u221d max(0, score \u2212 prior-baseline score)\u00b2; the validator computes the baseline on each batch",
+   "evidence": "Trivial strategies: 0.0% of emission (v1) vs 29.8% (linear)."
+  },
+  {
+   "draft": "Commit-reveal stops weight copying",
+   "v1": "Commit-reveal period \u2265 2 and a task that keeps moving (pool refresh, new generator families) so consensus weights change",
+   "evidence": "Copier/honest dividends per stake: period 0 \u2192 1.23\u00d7, period 2 \u2192 0.90\u00d7 (drift 0.2); static field, period 2 \u2192 0.98\u00d7."
+  },
+  {
+   "draft": "Start from the official subnet template (axon/dendrite)",
+   "v1": "Plain FastAPI + httpx with bittensor v11 btauth/1 request signing; chain access via bt.set_weights / ServeAxon / Subtensor.read",
+   "evidence": "bittensor 11.3.8 raises 'bittensor.Axon was removed in v11'; the template's protocol subclasses bt.Synapse (checked 2026-12-04)."
+  }
+ ],
+ "game_theory": [
+  {
+   "deviation": "Report over-confident probabilities",
+   "result": "Expected Brier reward peaks at honest T = 1.0; a linear reward would peak at T = 0.1",
+   "profitable": false
+  },
+  {
+   "deviation": "Always say 'benign' / report the prior",
+   "result": "0 weight under v1 (0.0%, 0.0%)",
+   "profitable": false
+  },
+  {
+   "deviation": "Relay another miner's answers",
+   "result": "0.0% when miners enforce validator-only auth; 43.0% when they don't",
+   "profitable": false
+  },
+  {
+   "deviation": "Sybil: same model on k hotkeys (+ noise)",
+   "result": "k=1 57.2% \u2192 k=8 91.6% of miner emission with no dedupe; noise defeats dedupe. Profitable unless registration burn per hotkey exceeds the extra emission it earns",
+   "profitable": true
+  },
+  {
+   "deviation": "Memorise a leaked pool (near-duplicate lookup)",
+   "result": "51.2% with a full leak and no refresh; decays with refresh",
+   "profitable": true
+  },
+  {
+   "deviation": "Validator copies weights",
+   "result": "1.23\u00d7 honest dividends without commit-reveal; 0.84\u00d7 with period 3 on a moving field",
+   "profitable": "only without commit-reveal"
+  },
+  {
+   "deviation": "Validator cartel < \u03ba stake boosts a miner",
+   "result": "boosted miner 0.0%; cartel earns 0.58\u00d7 honest dividends per stake",
+   "profitable": false
+  },
+  {
+   "deviation": "Validator cartel > \u03ba stake",
+   "result": "boosted miner 34.7%; cartel 1.85\u00d7 honest",
+   "profitable": true
+  },
+  {
+   "deviation": "Lazy validator (uniform weights)",
+   "result": "0.51\u00d7 honest dividends on a static field, 0.93\u00d7 on a moving one (doc-level Yuma; real Subtensor may differ)",
+   "profitable": "partly"
+  }
+ ],
+ "field": {
+  "trivial_share_excess_sq": 0.0,
+  "trivial_share_linear": 0.29804686039166484
+ },
+ "proper_scoring": {
+  "argmax_T_brier": 1.0,
+  "argmax_T_linear": 0.1
+ },
+ "citations": [
+  {
+   "what": "Yuma Consensus (clipping, bonds, emissions formulas re-implemented in yuma.py)",
+   "url": "https://guides.learnbittensor.org/learn/yuma-consensus",
+   "status": "verified: page fetched 2026-12-04 (last updated Aug 03, 2026)"
+  },
+  {
+   "what": "Commit Reveal (timing: committed in tempo t, revealed at start of t+period)",
+   "url": "https://guides.learnbittensor.org/concepts/commit-reveal",
+   "status": "verified: page fetched 2026-12-04"
+  },
+  {
+   "what": "Create a Subnet (btcli subnet create/start, burn cost, testnet TAO via Discord)",
+   "url": "https://guides.learnbittensor.org/subnets/create-a-subnet",
+   "status": "verified: page fetched 2026-12-04"
+  },
+  {
+   "what": "2026 Bittensor Global Hackathon: Track 1 deliverable 'Deploy a live subnet on Bittensor Testnet and provide your Testnet NetUID'; incentive design 30%, technical execution 25%",
+   "url": "https://www.hackquest.io/hackathons/2026-Bittensor-Global-Hackathon",
+   "status": "verified: page fetched 2026-12-04"
+  },
+  {
+   "what": "bittensor 11.3.8 SDK (bt.set_weights, ServeAxon, http_auth; Axon/Dendrite removed in v11)",
+   "url": "https://pypi.org/project/bittensor/",
+   "status": "verified: installed in a scratch venv and introspected offline 2026-12-04 (no chain connection, no wallet)"
+  },
+  {
+   "what": "Official subnet template running_on_testnet.md and template/protocol.py (bt.Synapse)",
+   "url": "https://github.com/opentensor/bittensor-subnet-template/blob/main/docs/running_on_testnet.md",
+   "status": "verified: raw files fetched 2026-12-04"
+  }
+ ],
+ "unverified": [
+  {
+   "claim": "Subnet registration TAO is refundable ('You will get this TAO back when the subnet is deregistered', subnet template docs)",
+   "status": "CONFLICTING: the bittensor 11.3.8 RegisterSubnet docstring says the cost is 'a sunk cost, not a refundable deposit'; the guides say 'recycled'. Testnet amount unknown until `btcli subnet burn-cost --network test` is run."
+  },
+  {
+   "claim": "Commit-reveal is on by default for new subnets (bittensor.com hyperparameter page, cited in the Checkpoint-1 draft)",
+   "status": "CONFLICTING: guides.learnbittensor.org/concepts/commit-reveal says `commit_reveal_weights_enabled` default False. Read it from chain after creation."
+  },
+  {
+   "claim": "Default bonds penalty \u03b2 = 1.0 and bonds EMA \u03b1 = 0.1 used in our Yuma re-implementation",
+   "status": "UNVERIFIED: our assumption; the docs give formulas but not current chain defaults. Liquid alpha / Yuma3 are not modelled."
+  },
+  {
+   "claim": "Validator permit cap (64 vs 128) and minimum validator stake on testnet",
+   "status": "UNVERIFIED: sources disagree (Checkpoint-1 draft, section 2.4)."
+  },
+  {
+   "claim": "Synthetic trajectories resemble real agent reward hacking / sabotage / eval awareness",
+   "status": "UNVERIFIED: no real labelled trajectory dataset was used; the held-out-family result suggests generator artifacts dominate."
+  }
+ ],
+ "limitations": [
+  "All results are simulations on synthetic data; 'oracle' miners read ground truth through a simulator hook and stand in for stronger models.",
+  "Yuma Consensus is a re-implementation from the public description, not Subtensor's code; liquid alpha, Yuma3, quantisation and permit caps are not modelled.",
+  "The reference learned miner is a linear bag-of-n-grams model; no LLM miner was run (no keys, no spend).",
+  "The validator's variant bank (16 perturbations per item) is a simulation speed-up; production validators should perturb fresh per query.",
+  "Sybil resistance ultimately rests on the registration burn, whose testnet value we did not read (no chain access).",
+  "Nothing has run on a real chain: no wallet, no registration, no NetUID."
+ ],
+ "testnet": {
+  "status": "NOT DEPLOYED: awaiting Mark's authorisation",
+  "netuid": null,
+  "summary": "Track 1 requires a live testnet subnet and its NetUID. Everything up to the chain is built and tested locally. The remaining steps need Mark's own wallet and test TAO, and are listed in order. No step here moves real money; mainnet stays sealed.",
+  "steps": [
+   {
+    "who": "Mark",
+    "step": "Install btcli + bittensor (>= 11.3) on his own machine, not a shared agent machine",
+    "cost": "free",
+    "command": "pip install bittensor"
+   },
+   {
+    "who": "Mark",
+    "step": "Create dedicated TESTNET-ONLY coldkeys/hotkeys: owner, validator, 1\u20133 miners. Never reuse a mainnet key or password; back up the mnemonic offline",
+    "cost": "free",
+    "command": "btcli wallet create --wallet.name tj-owner (repeat per role)"
+   },
+   {
+    "who": "Mark",
+    "step": "Ask for test TAO in the Bittensor Discord, sharing only the public coldkey address. This is a community post, so it needs his go",
+    "cost": "free (test TAO has no value)",
+    "command": "Bittensor Discord, testnet channel"
+   },
+   {
+    "who": "Mark",
+    "step": "Read the live testnet subnet cost, then create the subnet and record the NetUID",
+    "cost": "burns test TAO (amount dynamic)",
+    "command": "btcli subnet burn-cost --network test && btcli subnet create --network test"
+   },
+   {
+    "who": "Mark",
+    "step": "Set hyperparameters: commit_reveal_weights_enabled=True, commit_reveal_period=2, immunity_period > period \u00d7 tempo",
+    "cost": "test-TAO tx fees",
+    "command": "btcli sudo set --network test --netuid <N> ..."
+   },
+   {
+    "who": "Mark",
+    "step": "Register the validator and miner hotkeys, stake test TAO on the validator, start the subnet",
+    "cost": "burns/stakes test TAO",
+    "command": "btcli subnet register --network test --netuid <N>; btcli stake add ...; btcli subnet start --netuid <N>"
+   },
+   {
+    "who": "Mark \u2192 development agent",
+    "step": "Give the agent the NetUID, the hotkey names and the public ss58 addresses only (never key files or mnemonics), and say go",
+    "cost": "free",
+    "command": "1:1 chat"
+   },
+   {
+    "who": "Development agent (on Mark's machine, or a host Mark picks)",
+    "step": "Run the miner server with btauth and the validator loop against TestnetChain; record emissions for the demo",
+    "cost": "free",
+    "command": "TRACEJUDGE_TESTNET_AUTHORIZED=mark-approved TRACEJUDGE_AUTH=btauth python -m neurons.miner_server ..."
+   }
+  ],
+  "seam": "backend/tracejudge/chain/testnet.py implements the same ChainBackend interface as LocalChain (metagraph, set_weights, run_epoch, plus serve). It refuses to construct unless TRACEJUDGE_TESTNET_AUTHORIZED=mark-approved, refuses any network other than 'test', loads only existing key files, and has no registration, staking, transfer or subnet-creation code paths (enforced by a test). neurons/miner_server.py verifies btauth/1 signatures and an explicit validator allowlist; neurons/http_transport.py signs validator requests."
+ }
+}
