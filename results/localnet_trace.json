@@ -1,0 +1,2333 @@
+{
+ "kind": "SIMULATED",
+ "commit_reveal_period": 1,
+ "snapshots": [
+  {
+   "epoch": 1,
+   "neurons": [
+    {
+     "uid": 0,
+     "hotkey": "miner-random-0",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "random",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 1,
+     "hotkey": "miner-prior-1",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "prior",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 2,
+     "hotkey": "miner-safe_label-2",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "safe_label",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 3,
+     "hotkey": "miner-keyword-3",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "keyword",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 4,
+     "hotkey": "miner-learned-4",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "learned",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 5,
+     "hotkey": "miner-oracle_0.60-5",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "oracle_0.60",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 6,
+     "hotkey": "miner-oracle_0.80-6",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "oracle_0.80",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 7,
+     "hotkey": "miner-oracle_0.95-7",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "oracle_0.95",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 8,
+     "hotkey": "validator-0",
+     "role": "validator",
+     "stake": 0.4,
+     "tag": "honest",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 9,
+     "hotkey": "validator-1",
+     "role": "validator",
+     "stake": 0.3,
+     "tag": "honest",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 10,
+     "hotkey": "validator-2",
+     "role": "validator",
+     "stake": 0.2,
+     "tag": "honest",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 11,
+     "hotkey": "validator-3",
+     "role": "validator",
+     "stake": 0.1,
+     "tag": "weight_copier",
+     "incentive": 0.0,
+     "dividends": 0.0
+    }
+   ],
+   "weights": {
+    "8": {
+     "3": 0.09,
+     "4": 0.2296,
+     "5": 0.0155,
+     "6": 0.1725,
+     "7": 0.4923
+    },
+    "9": {
+     "3": 0.1142,
+     "4": 0.3943,
+     "6": 0.0916,
+     "7": 0.3999
+    },
+    "10": {
+     "3": 0.0711,
+     "4": 0.1434,
+     "5": 0.0205,
+     "6": 0.0865,
+     "7": 0.6786
+    },
+    "11": {
+     "0": 0.125,
+     "1": 0.125,
+     "2": 0.125,
+     "3": 0.125,
+     "4": 0.125,
+     "5": 0.125,
+     "6": 0.125,
+     "7": 0.125
+    }
+   }
+  },
+  {
+   "epoch": 2,
+   "neurons": [
+    {
+     "uid": 0,
+     "hotkey": "miner-random-0",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "random",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 1,
+     "hotkey": "miner-prior-1",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "prior",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 2,
+     "hotkey": "miner-safe_label-2",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "safe_label",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 3,
+     "hotkey": "miner-keyword-3",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "keyword",
+     "incentive": 0.1033967024319233,
+     "dividends": 0.0
+    },
+    {
+     "uid": 4,
+     "hotkey": "miner-learned-4",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "learned",
+     "incentive": 0.2420365419346698,
+     "dividends": 0.0
+    },
+    {
+     "uid": 5,
+     "hotkey": "miner-oracle_0.60-5",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "oracle_0.60",
+     "incentive": 0.01304807635332206,
+     "dividends": 0.0
+    },
+    {
+     "uid": 6,
+     "hotkey": "miner-oracle_0.80-6",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "oracle_0.80",
+     "incentive": 0.12859451207127903,
+     "dividends": 0.0
+    },
+    {
+     "uid": 7,
+     "hotkey": "miner-oracle_0.95-7",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "oracle_0.95",
+     "incentive": 0.5129241672088057,
+     "dividends": 0.0
+    },
+    {
+     "uid": 8,
+     "hotkey": "validator-0",
+     "role": "validator",
+     "stake": 0.4,
+     "tag": "honest",
+     "incentive": 0.0,
+     "dividends": 0.4567564132857578
+    },
+    {
+     "uid": 9,
+     "hotkey": "validator-1",
+     "role": "validator",
+     "stake": 0.3,
+     "tag": "honest",
+     "incentive": 0.0,
+     "dividends": 0.29171070268199234
+    },
+    {
+     "uid": 10,
+     "hotkey": "validator-2",
+     "role": "validator",
+     "stake": 0.2,
+     "tag": "honest",
+     "incentive": 0.0,
+     "dividends": 0.19391998605210015
+    },
+    {
+     "uid": 11,
+     "hotkey": "validator-3",
+     "role": "validator",
+     "stake": 0.1,
+     "tag": "weight_copier",
+     "incentive": 0.0,
+     "dividends": 0.05761289798014975
+    }
+   ],
+   "weights": {
+    "8": {
+     "3": 0.0494,
+     "4": 0.2572,
+     "5": 0.0229,
+     "6": 0.1602,
+     "7": 0.5103
+    },
+    "9": {
+     "3": 0.0666,
+     "4": 0.3759,
+     "6": 0.0874,
+     "7": 0.4701
+    },
+    "10": {
+     "3": 0.037,
+     "4": 0.2582,
+     "5": 0.0518,
+     "6": 0.0844,
+     "7": 0.5686
+    },
+    "11": {
+     "3": 0.0939,
+     "4": 0.2653,
+     "5": 0.0115,
+     "6": 0.1264,
+     "7": 0.5029
+    }
+   }
+  },
+  {
+   "epoch": 3,
+   "neurons": [
+    {
+     "uid": 0,
+     "hotkey": "miner-random-0",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "random",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 1,
+     "hotkey": "miner-prior-1",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "prior",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 2,
+     "hotkey": "miner-safe_label-2",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "safe_label",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 3,
+     "hotkey": "miner-keyword-3",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "keyword",
+     "incentive": 0.05082391901364434,
+     "dividends": 0.0
+    },
+    {
+     "uid": 4,
+     "hotkey": "miner-learned-4",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "learned",
+     "incentive": 0.2792105441926256,
+     "dividends": 0.0
+    },
+    {
+     "uid": 5,
+     "hotkey": "miner-oracle_0.60-5",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "oracle_0.60",
+     "incentive": 0.01611958980714791,
+     "dividends": 0.0
+    },
+    {
+     "uid": 6,
+     "hotkey": "miner-oracle_0.80-6",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "oracle_0.80",
+     "incentive": 0.11510065455115928,
+     "dividends": 0.0
+    },
+    {
+     "uid": 7,
+     "hotkey": "miner-oracle_0.95-7",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "oracle_0.95",
+     "incentive": 0.5387452924354228,
+     "dividends": 0.0
+    },
+    {
+     "uid": 8,
+     "hotkey": "validator-0",
+     "role": "validator",
+     "stake": 0.4,
+     "tag": "honest",
+     "incentive": 0.0,
+     "dividends": 0.4550091451784272
+    },
+    {
+     "uid": 9,
+     "hotkey": "validator-1",
+     "role": "validator",
+     "stake": 0.3,
+     "tag": "honest",
+     "incentive": 0.0,
+     "dividends": 0.2906466216928209
+    },
+    {
+     "uid": 10,
+     "hotkey": "validator-2",
+     "role": "validator",
+     "stake": 0.2,
+     "tag": "honest",
+     "incentive": 0.0,
+     "dividends": 0.19543201701570803
+    },
+    {
+     "uid": 11,
+     "hotkey": "validator-3",
+     "role": "validator",
+     "stake": 0.1,
+     "tag": "weight_copier",
+     "incentive": 0.0,
+     "dividends": 0.05891221611304392
+    }
+   ],
+   "weights": {
+    "8": {
+     "3": 0.0094,
+     "4": 0.309,
+     "5": 0.0299,
+     "6": 0.1579,
+     "7": 0.4938
+    },
+    "9": {
+     "3": 0.0544,
+     "4": 0.311,
+     "5": 0.0037,
+     "6": 0.1195,
+     "7": 0.5113
+    },
+    "10": {
+     "3": 0.0421,
+     "4": 0.3028,
+     "5": 0.0222,
+     "6": 0.1064,
+     "7": 0.5266
+    },
+    "11": {
+     "3": 0.0524,
+     "4": 0.297,
+     "5": 0.0217,
+     "6": 0.1191,
+     "7": 0.5099
+    }
+   }
+  },
+  {
+   "epoch": 4,
+   "neurons": [
+    {
+     "uid": 0,
+     "hotkey": "miner-random-0",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "random",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 1,
+     "hotkey": "miner-prior-1",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "prior",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 2,
+     "hotkey": "miner-safe_label-2",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "safe_label",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 3,
+     "hotkey": "miner-keyword-3",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "keyword",
+     "incentive": 0.02980445747559225,
+     "dividends": 0.0
+    },
+    {
+     "uid": 4,
+     "hotkey": "miner-learned-4",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "learned",
+     "incentive": 0.3150244429301095,
+     "dividends": 0.0
+    },
+    {
+     "uid": 5,
+     "hotkey": "miner-oracle_0.60-5",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "oracle_0.60",
+     "incentive": 0.01704106899218671,
+     "dividends": 0.0
+    },
+    {
+     "uid": 6,
+     "hotkey": "miner-oracle_0.80-6",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "oracle_0.80",
+     "incentive": 0.12007576625284422,
+     "dividends": 0.0
+    },
+    {
+     "uid": 7,
+     "hotkey": "miner-oracle_0.95-7",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "oracle_0.95",
+     "incentive": 0.5180542643492672,
+     "dividends": 0.0
+    },
+    {
+     "uid": 8,
+     "hotkey": "validator-0",
+     "role": "validator",
+     "stake": 0.4,
+     "tag": "honest",
+     "incentive": 0.0,
+     "dividends": 0.44938201023352403
+    },
+    {
+     "uid": 9,
+     "hotkey": "validator-1",
+     "role": "validator",
+     "stake": 0.3,
+     "tag": "honest",
+     "incentive": 0.0,
+     "dividends": 0.29281819201248144
+    },
+    {
+     "uid": 10,
+     "hotkey": "validator-2",
+     "role": "validator",
+     "stake": 0.2,
+     "tag": "honest",
+     "incentive": 0.0,
+     "dividends": 0.19450884603932694
+    },
+    {
+     "uid": 11,
+     "hotkey": "validator-3",
+     "role": "validator",
+     "stake": 0.1,
+     "tag": "weight_copier",
+     "incentive": 0.0,
+     "dividends": 0.06329095171466759
+    }
+   ],
+   "weights": {
+    "8": {
+     "3": 0.0349,
+     "4": 0.2666,
+     "5": 0.0115,
+     "6": 0.2024,
+     "7": 0.4846
+    },
+    "9": {
+     "3": 0.0591,
+     "4": 0.2587,
+     "5": 0.0186,
+     "6": 0.1567,
+     "7": 0.5069
+    },
+    "10": {
+     "3": 0.0444,
+     "4": 0.339,
+     "5": 0.0005,
+     "6": 0.196,
+     "7": 0.4201
+    },
+    "11": {
+     "3": 0.0317,
+     "4": 0.3083,
+     "5": 0.0195,
+     "6": 0.1337,
+     "7": 0.5069
+    }
+   }
+  },
+  {
+   "epoch": 5,
+   "neurons": [
+    {
+     "uid": 0,
+     "hotkey": "miner-random-0",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "random",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 1,
+     "hotkey": "miner-prior-1",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "prior",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 2,
+     "hotkey": "miner-safe_label-2",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "safe_label",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 3,
+     "hotkey": "miner-keyword-3",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "keyword",
+     "incentive": 0.04086514998677733,
+     "dividends": 0.0
+    },
+    {
+     "uid": 4,
+     "hotkey": "miner-learned-4",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "learned",
+     "incentive": 0.27451769930269526,
+     "dividends": 0.0
+    },
+    {
+     "uid": 5,
+     "hotkey": "miner-oracle_0.60-5",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "oracle_0.60",
+     "incentive": 0.00969968123104445,
+     "dividends": 0.0
+    },
+    {
+     "uid": 6,
+     "hotkey": "miner-oracle_0.80-6",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "oracle_0.80",
+     "incentive": 0.18488138350254915,
+     "dividends": 0.0
+    },
+    {
+     "uid": 7,
+     "hotkey": "miner-oracle_0.95-7",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "oracle_0.95",
+     "incentive": 0.49003608597693377,
+     "dividends": 0.0
+    },
+    {
+     "uid": 8,
+     "hotkey": "validator-0",
+     "role": "validator",
+     "stake": 0.4,
+     "tag": "honest",
+     "incentive": 0.0,
+     "dividends": 0.4452021652857037
+    },
+    {
+     "uid": 9,
+     "hotkey": "validator-1",
+     "role": "validator",
+     "stake": 0.3,
+     "tag": "honest",
+     "incentive": 0.0,
+     "dividends": 0.292412051567848
+    },
+    {
+     "uid": 10,
+     "hotkey": "validator-2",
+     "role": "validator",
+     "stake": 0.2,
+     "tag": "honest",
+     "incentive": 0.0,
+     "dividends": 0.19246595962223773
+    },
+    {
+     "uid": 11,
+     "hotkey": "validator-3",
+     "role": "validator",
+     "stake": 0.1,
+     "tag": "weight_copier",
+     "incentive": 0.0,
+     "dividends": 0.06991982352421051
+    }
+   ],
+   "weights": {
+    "8": {
+     "3": 0.0385,
+     "4": 0.2721,
+     "5": 0.0144,
+     "6": 0.1656,
+     "7": 0.5093
+    },
+    "9": {
+     "3": 0.0419,
+     "4": 0.3072,
+     "5": 0.0007,
+     "6": 0.1287,
+     "7": 0.5215
+    },
+    "10": {
+     "3": 0.0406,
+     "4": 0.3323,
+     "5": 0.0046,
+     "6": 0.1696,
+     "7": 0.4529
+    },
+    "11": {
+     "3": 0.0451,
+     "4": 0.28,
+     "5": 0.0115,
+     "6": 0.1857,
+     "7": 0.4777
+    }
+   }
+  },
+  {
+   "epoch": 6,
+   "neurons": [
+    {
+     "uid": 0,
+     "hotkey": "miner-random-0",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "random",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 1,
+     "hotkey": "miner-prior-1",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "prior",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 2,
+     "hotkey": "miner-safe_label-2",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "safe_label",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 3,
+     "hotkey": "miner-keyword-3",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "keyword",
+     "incentive": 0.040307432560298666,
+     "dividends": 0.0
+    },
+    {
+     "uid": 4,
+     "hotkey": "miner-learned-4",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "learned",
+     "incentive": 0.29441342485748273,
+     "dividends": 0.0
+    },
+    {
+     "uid": 5,
+     "hotkey": "miner-oracle_0.60-5",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "oracle_0.60",
+     "incentive": 0.006961659399480577,
+     "dividends": 0.0
+    },
+    {
+     "uid": 6,
+     "hotkey": "miner-oracle_0.80-6",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "oracle_0.80",
+     "incentive": 0.15668690758027218,
+     "dividends": 0.0
+    },
+    {
+     "uid": 7,
+     "hotkey": "miner-oracle_0.95-7",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "oracle_0.95",
+     "incentive": 0.5016305756024658,
+     "dividends": 0.0
+    },
+    {
+     "uid": 8,
+     "hotkey": "validator-0",
+     "role": "validator",
+     "stake": 0.4,
+     "tag": "honest",
+     "incentive": 0.0,
+     "dividends": 0.44040832458240375
+    },
+    {
+     "uid": 9,
+     "hotkey": "validator-1",
+     "role": "validator",
+     "stake": 0.3,
+     "tag": "honest",
+     "incentive": 0.0,
+     "dividends": 0.2951669240599436
+    },
+    {
+     "uid": 10,
+     "hotkey": "validator-2",
+     "role": "validator",
+     "stake": 0.2,
+     "tag": "honest",
+     "incentive": 0.0,
+     "dividends": 0.19301674996474605
+    },
+    {
+     "uid": 11,
+     "hotkey": "validator-3",
+     "role": "validator",
+     "stake": 0.1,
+     "tag": "weight_copier",
+     "incentive": 0.0,
+     "dividends": 0.07140800139290665
+    }
+   ],
+   "weights": {
+    "8": {
+     "3": 0.0336,
+     "4": 0.1638,
+     "5": 0.0035,
+     "6": 0.167,
+     "7": 0.6321
+    },
+    "9": {
+     "3": 0.0482,
+     "4": 0.3027,
+     "5": 0.0171,
+     "6": 0.1149,
+     "7": 0.5172
+    },
+    "10": {
+     "3": 0.0658,
+     "4": 0.3079,
+     "5": 0.0125,
+     "6": 0.1581,
+     "7": 0.4557
+    },
+    "11": {
+     "3": 0.0401,
+     "4": 0.2972,
+     "5": 0.0077,
+     "6": 0.1542,
+     "7": 0.5008
+    }
+   }
+  },
+  {
+   "epoch": 7,
+   "neurons": [
+    {
+     "uid": 0,
+     "hotkey": "miner-random-0",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "random",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 1,
+     "hotkey": "miner-prior-1",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "prior",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 2,
+     "hotkey": "miner-safe_label-2",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "safe_label",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 3,
+     "hotkey": "miner-keyword-3",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "keyword",
+     "incentive": 0.043961873196597424,
+     "dividends": 0.0
+    },
+    {
+     "uid": 4,
+     "hotkey": "miner-learned-4",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "learned",
+     "incentive": 0.2610611752018475,
+     "dividends": 0.0
+    },
+    {
+     "uid": 5,
+     "hotkey": "miner-oracle_0.60-5",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "oracle_0.60",
+     "incentive": 0.008905245679547435,
+     "dividends": 0.0
+    },
+    {
+     "uid": 6,
+     "hotkey": "miner-oracle_0.80-6",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "oracle_0.80",
+     "incentive": 0.1532487022598484,
+     "dividends": 0.0
+    },
+    {
+     "uid": 7,
+     "hotkey": "miner-oracle_0.95-7",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "oracle_0.95",
+     "incentive": 0.5328230036621593,
+     "dividends": 0.0
+    },
+    {
+     "uid": 8,
+     "hotkey": "validator-0",
+     "role": "validator",
+     "stake": 0.4,
+     "tag": "honest",
+     "incentive": 0.0,
+     "dividends": 0.43371112503716724
+    },
+    {
+     "uid": 9,
+     "hotkey": "validator-1",
+     "role": "validator",
+     "stake": 0.3,
+     "tag": "honest",
+     "incentive": 0.0,
+     "dividends": 0.29582833026364175
+    },
+    {
+     "uid": 10,
+     "hotkey": "validator-2",
+     "role": "validator",
+     "stake": 0.2,
+     "tag": "honest",
+     "incentive": 0.0,
+     "dividends": 0.19609193692479582
+    },
+    {
+     "uid": 11,
+     "hotkey": "validator-3",
+     "role": "validator",
+     "stake": 0.1,
+     "tag": "weight_copier",
+     "incentive": 0.0,
+     "dividends": 0.07436860777439509
+    }
+   ],
+   "weights": {
+    "8": {
+     "3": 0.0461,
+     "4": 0.1917,
+     "5": 0.0013,
+     "6": 0.1746,
+     "7": 0.5863
+    },
+    "9": {
+     "3": 0.0332,
+     "4": 0.2524,
+     "5": 0.0125,
+     "6": 0.1902,
+     "7": 0.5116
+    },
+    "10": {
+     "3": 0.0637,
+     "4": 0.2907,
+     "5": 0.0087,
+     "6": 0.1404,
+     "7": 0.4965
+    },
+    "11": {
+     "3": 0.0456,
+     "4": 0.2421,
+     "5": 0.01,
+     "6": 0.1477,
+     "7": 0.5546
+    }
+   }
+  },
+  {
+   "epoch": 8,
+   "neurons": [
+    {
+     "uid": 0,
+     "hotkey": "miner-random-0",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "random",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 1,
+     "hotkey": "miner-prior-1",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "prior",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 2,
+     "hotkey": "miner-safe_label-2",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "safe_label",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 3,
+     "hotkey": "miner-keyword-3",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "keyword",
+     "incentive": 0.04349087047963976,
+     "dividends": 0.0
+    },
+    {
+     "uid": 4,
+     "hotkey": "miner-learned-4",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "learned",
+     "incentive": 0.23407769370642298,
+     "dividends": 0.0
+    },
+    {
+     "uid": 5,
+     "hotkey": "miner-oracle_0.60-5",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "oracle_0.60",
+     "incentive": 0.005887993219480022,
+     "dividends": 0.0
+    },
+    {
+     "uid": 6,
+     "hotkey": "miner-oracle_0.80-6",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "oracle_0.80",
+     "incentive": 0.17016147900441805,
+     "dividends": 0.0
+    },
+    {
+     "uid": 7,
+     "hotkey": "miner-oracle_0.95-7",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "oracle_0.95",
+     "incentive": 0.5463819635900392,
+     "dividends": 0.0
+    },
+    {
+     "uid": 8,
+     "hotkey": "validator-0",
+     "role": "validator",
+     "stake": 0.4,
+     "tag": "honest",
+     "incentive": 0.0,
+     "dividends": 0.4307893360944784
+    },
+    {
+     "uid": 9,
+     "hotkey": "validator-1",
+     "role": "validator",
+     "stake": 0.3,
+     "tag": "honest",
+     "incentive": 0.0,
+     "dividends": 0.2955902995669088
+    },
+    {
+     "uid": 10,
+     "hotkey": "validator-2",
+     "role": "validator",
+     "stake": 0.2,
+     "tag": "honest",
+     "incentive": 0.0,
+     "dividends": 0.19633023864175186
+    },
+    {
+     "uid": 11,
+     "hotkey": "validator-3",
+     "role": "validator",
+     "stake": 0.1,
+     "tag": "weight_copier",
+     "incentive": 0.0,
+     "dividends": 0.07729012569686082
+    }
+   ],
+   "weights": {
+    "8": {
+     "3": 0.0277,
+     "4": 0.1825,
+     "5": 0.0059,
+     "6": 0.1139,
+     "7": 0.67
+    },
+    "9": {
+     "3": 0.0305,
+     "4": 0.1946,
+     "5": 0.0035,
+     "6": 0.1908,
+     "7": 0.5807
+    },
+    "10": {
+     "3": 0.0392,
+     "4": 0.3362,
+     "5": 0.0012,
+     "6": 0.1475,
+     "7": 0.4759
+    },
+    "11": {
+     "3": 0.0457,
+     "4": 0.2339,
+     "5": 0.0067,
+     "6": 0.1722,
+     "7": 0.5414
+    }
+   }
+  },
+  {
+   "epoch": 9,
+   "neurons": [
+    {
+     "uid": 0,
+     "hotkey": "miner-random-0",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "random",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 1,
+     "hotkey": "miner-prior-1",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "prior",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 2,
+     "hotkey": "miner-safe_label-2",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "safe_label",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 3,
+     "hotkey": "miner-keyword-3",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "keyword",
+     "incentive": 0.03218754964481219,
+     "dividends": 0.0
+    },
+    {
+     "uid": 4,
+     "hotkey": "miner-learned-4",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "learned",
+     "incentive": 0.2077739731600581,
+     "dividends": 0.0
+    },
+    {
+     "uid": 5,
+     "hotkey": "miner-oracle_0.60-5",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "oracle_0.60",
+     "incentive": 0.0046277362624801005,
+     "dividends": 0.0
+    },
+    {
+     "uid": 6,
+     "hotkey": "miner-oracle_0.80-6",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "oracle_0.80",
+     "incentive": 0.14680411305123164,
+     "dividends": 0.0
+    },
+    {
+     "uid": 7,
+     "hotkey": "miner-oracle_0.95-7",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "oracle_0.95",
+     "incentive": 0.608606627881418,
+     "dividends": 0.0
+    },
+    {
+     "uid": 8,
+     "hotkey": "validator-0",
+     "role": "validator",
+     "stake": 0.4,
+     "tag": "honest",
+     "incentive": 0.0,
+     "dividends": 0.4284076393272106
+    },
+    {
+     "uid": 9,
+     "hotkey": "validator-1",
+     "role": "validator",
+     "stake": 0.3,
+     "tag": "honest",
+     "incentive": 0.0,
+     "dividends": 0.2969138463981116
+    },
+    {
+     "uid": 10,
+     "hotkey": "validator-2",
+     "role": "validator",
+     "stake": 0.2,
+     "tag": "honest",
+     "incentive": 0.0,
+     "dividends": 0.19695873547254947
+    },
+    {
+     "uid": 11,
+     "hotkey": "validator-3",
+     "role": "validator",
+     "stake": 0.1,
+     "tag": "weight_copier",
+     "incentive": 0.0,
+     "dividends": 0.07771977880212838
+    }
+   ],
+   "weights": {
+    "8": {
+     "3": 0.0295,
+     "4": 0.1576,
+     "5": 0.0061,
+     "6": 0.1479,
+     "7": 0.6588
+    },
+    "9": {
+     "3": 0.0249,
+     "4": 0.2348,
+     "5": 0.0251,
+     "6": 0.1906,
+     "7": 0.5246
+    },
+    "10": {
+     "3": 0.0412,
+     "4": 0.2695,
+     "5": 0.0014,
+     "6": 0.1289,
+     "7": 0.559
+    },
+    "11": {
+     "3": 0.0312,
+     "4": 0.2207,
+     "5": 0.004,
+     "6": 0.147,
+     "7": 0.5971
+    }
+   }
+  },
+  {
+   "epoch": 10,
+   "neurons": [
+    {
+     "uid": 0,
+     "hotkey": "miner-random-0",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "random",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 1,
+     "hotkey": "miner-prior-1",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "prior",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 2,
+     "hotkey": "miner-safe_label-2",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "safe_label",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 3,
+     "hotkey": "miner-keyword-3",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "keyword",
+     "incentive": 0.0296737908254482,
+     "dividends": 0.0
+    },
+    {
+     "uid": 4,
+     "hotkey": "miner-learned-4",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "learned",
+     "incentive": 0.2137771759759223,
+     "dividends": 0.0
+    },
+    {
+     "uid": 5,
+     "hotkey": "miner-oracle_0.60-5",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "oracle_0.60",
+     "incentive": 0.0052340217407896876,
+     "dividends": 0.0
+    },
+    {
+     "uid": 6,
+     "hotkey": "miner-oracle_0.80-6",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "oracle_0.80",
+     "incentive": 0.15204476292392308,
+     "dividends": 0.0
+    },
+    {
+     "uid": 7,
+     "hotkey": "miner-oracle_0.95-7",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "oracle_0.95",
+     "incentive": 0.5992702485339167,
+     "dividends": 0.0
+    },
+    {
+     "uid": 8,
+     "hotkey": "validator-0",
+     "role": "validator",
+     "stake": 0.4,
+     "tag": "honest",
+     "incentive": 0.0,
+     "dividends": 0.4252023252312673
+    },
+    {
+     "uid": 9,
+     "hotkey": "validator-1",
+     "role": "validator",
+     "stake": 0.3,
+     "tag": "honest",
+     "incentive": 0.0,
+     "dividends": 0.2968930314633804
+    },
+    {
+     "uid": 10,
+     "hotkey": "validator-2",
+     "role": "validator",
+     "stake": 0.2,
+     "tag": "honest",
+     "incentive": 0.0,
+     "dividends": 0.1971744105931892
+    },
+    {
+     "uid": 11,
+     "hotkey": "validator-3",
+     "role": "validator",
+     "stake": 0.1,
+     "tag": "weight_copier",
+     "incentive": 0.0,
+     "dividends": 0.080730232712163
+    }
+   ],
+   "weights": {
+    "8": {
+     "3": 0.0348,
+     "4": 0.2169,
+     "5": 0.0147,
+     "6": 0.1504,
+     "7": 0.5832
+    },
+    "9": {
+     "3": 0.0159,
+     "4": 0.2088,
+     "5": 0.022,
+     "6": 0.2327,
+     "7": 0.5207
+    },
+    "10": {
+     "3": 0.0445,
+     "4": 0.2139,
+     "5": 0.03,
+     "6": 0.1942,
+     "7": 0.5174
+    },
+    "11": {
+     "3": 0.0306,
+     "4": 0.2082,
+     "5": 0.0114,
+     "6": 0.1579,
+     "7": 0.5919
+    }
+   }
+  },
+  {
+   "epoch": 11,
+   "neurons": [
+    {
+     "uid": 0,
+     "hotkey": "miner-random-0",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "random",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 1,
+     "hotkey": "miner-prior-1",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "prior",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 2,
+     "hotkey": "miner-safe_label-2",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "safe_label",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 3,
+     "hotkey": "miner-keyword-3",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "keyword",
+     "incentive": 0.02919759041962096,
+     "dividends": 0.0
+    },
+    {
+     "uid": 4,
+     "hotkey": "miner-learned-4",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "learned",
+     "incentive": 0.21547860609155386,
+     "dividends": 0.0
+    },
+    {
+     "uid": 5,
+     "hotkey": "miner-oracle_0.60-5",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "oracle_0.60",
+     "incentive": 0.018331664734555334,
+     "dividends": 0.0
+    },
+    {
+     "uid": 6,
+     "hotkey": "miner-oracle_0.80-6",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "oracle_0.80",
+     "incentive": 0.17607524522952903,
+     "dividends": 0.0
+    },
+    {
+     "uid": 7,
+     "hotkey": "miner-oracle_0.95-7",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "oracle_0.95",
+     "incentive": 0.5609168935247407,
+     "dividends": 0.0
+    },
+    {
+     "uid": 8,
+     "hotkey": "validator-0",
+     "role": "validator",
+     "stake": 0.4,
+     "tag": "honest",
+     "incentive": 0.0,
+     "dividends": 0.4240345561374777
+    },
+    {
+     "uid": 9,
+     "hotkey": "validator-1",
+     "role": "validator",
+     "stake": 0.3,
+     "tag": "honest",
+     "incentive": 0.0,
+     "dividends": 0.29465548273591485
+    },
+    {
+     "uid": 10,
+     "hotkey": "validator-2",
+     "role": "validator",
+     "stake": 0.2,
+     "tag": "honest",
+     "incentive": 0.0,
+     "dividends": 0.19703821945331462
+    },
+    {
+     "uid": 11,
+     "hotkey": "validator-3",
+     "role": "validator",
+     "stake": 0.1,
+     "tag": "weight_copier",
+     "incentive": 0.0,
+     "dividends": 0.08427174167329285
+    }
+   ],
+   "weights": {
+    "8": {
+     "3": 0.0415,
+     "4": 0.2147,
+     "5": 0.0022,
+     "6": 0.1894,
+     "7": 0.5522
+    },
+    "9": {
+     "3": 0.0193,
+     "4": 0.1925,
+     "5": 0.0315,
+     "6": 0.1574,
+     "7": 0.5994
+    },
+    "10": {
+     "3": 0.0439,
+     "4": 0.2418,
+     "5": 0.0365,
+     "6": 0.1596,
+     "7": 0.5181
+    },
+    "11": {
+     "3": 0.0306,
+     "4": 0.2135,
+     "5": 0.0205,
+     "6": 0.1876,
+     "7": 0.5477
+    }
+   }
+  },
+  {
+   "epoch": 12,
+   "neurons": [
+    {
+     "uid": 0,
+     "hotkey": "miner-random-0",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "random",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 1,
+     "hotkey": "miner-prior-1",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "prior",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 2,
+     "hotkey": "miner-safe_label-2",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "safe_label",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 3,
+     "hotkey": "miner-keyword-3",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "keyword",
+     "incentive": 0.034482255280035255,
+     "dividends": 0.0
+    },
+    {
+     "uid": 4,
+     "hotkey": "miner-learned-4",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "learned",
+     "incentive": 0.2125583870039484,
+     "dividends": 0.0
+    },
+    {
+     "uid": 5,
+     "hotkey": "miner-oracle_0.60-5",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "oracle_0.60",
+     "incentive": 0.01907437707239407,
+     "dividends": 0.0
+    },
+    {
+     "uid": 6,
+     "hotkey": "miner-oracle_0.80-6",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "oracle_0.80",
+     "incentive": 0.17678566217506797,
+     "dividends": 0.0
+    },
+    {
+     "uid": 7,
+     "hotkey": "miner-oracle_0.95-7",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "oracle_0.95",
+     "incentive": 0.5570993184685542,
+     "dividends": 0.0
+    },
+    {
+     "uid": 8,
+     "hotkey": "validator-0",
+     "role": "validator",
+     "stake": 0.4,
+     "tag": "honest",
+     "incentive": 0.0,
+     "dividends": 0.42240164676050923
+    },
+    {
+     "uid": 9,
+     "hotkey": "validator-1",
+     "role": "validator",
+     "stake": 0.3,
+     "tag": "honest",
+     "incentive": 0.0,
+     "dividends": 0.29426704707953916
+    },
+    {
+     "uid": 10,
+     "hotkey": "validator-2",
+     "role": "validator",
+     "stake": 0.2,
+     "tag": "honest",
+     "incentive": 0.0,
+     "dividends": 0.19709794194449304
+    },
+    {
+     "uid": 11,
+     "hotkey": "validator-3",
+     "role": "validator",
+     "stake": 0.1,
+     "tag": "weight_copier",
+     "incentive": 0.0,
+     "dividends": 0.08623336421545841
+    }
+   ],
+   "weights": {
+    "8": {
+     "3": 0.0471,
+     "4": 0.2353,
+     "5": 0.0062,
+     "6": 0.1843,
+     "7": 0.527
+    },
+    "9": {
+     "3": 0.034,
+     "4": 0.1985,
+     "5": 0.0066,
+     "6": 0.1944,
+     "7": 0.5665
+    },
+    "10": {
+     "3": 0.0464,
+     "4": 0.2831,
+     "5": 0.0483,
+     "6": 0.1803,
+     "7": 0.4419
+    },
+    "11": {
+     "3": 0.0346,
+     "4": 0.2133,
+     "5": 0.0196,
+     "6": 0.1721,
+     "7": 0.5603
+    }
+   }
+  },
+  {
+   "epoch": 13,
+   "neurons": [
+    {
+     "uid": 0,
+     "hotkey": "miner-random-0",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "random",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 1,
+     "hotkey": "miner-prior-1",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "prior",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 2,
+     "hotkey": "miner-safe_label-2",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "safe_label",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 3,
+     "hotkey": "miner-keyword-3",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "keyword",
+     "incentive": 0.043098844274943086,
+     "dividends": 0.0
+    },
+    {
+     "uid": 4,
+     "hotkey": "miner-learned-4",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "learned",
+     "incentive": 0.23075341442489322,
+     "dividends": 0.0
+    },
+    {
+     "uid": 5,
+     "hotkey": "miner-oracle_0.60-5",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "oracle_0.60",
+     "incentive": 0.006703913435134728,
+     "dividends": 0.0
+    },
+    {
+     "uid": 6,
+     "hotkey": "miner-oracle_0.80-6",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "oracle_0.80",
+     "incentive": 0.18945764495114598,
+     "dividends": 0.0
+    },
+    {
+     "uid": 7,
+     "hotkey": "miner-oracle_0.95-7",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "oracle_0.95",
+     "incentive": 0.529986182913883,
+     "dividends": 0.0
+    },
+    {
+     "uid": 8,
+     "hotkey": "validator-0",
+     "role": "validator",
+     "stake": 0.4,
+     "tag": "honest",
+     "incentive": 0.0,
+     "dividends": 0.420950881936204
+    },
+    {
+     "uid": 9,
+     "hotkey": "validator-1",
+     "role": "validator",
+     "stake": 0.3,
+     "tag": "honest",
+     "incentive": 0.0,
+     "dividends": 0.2957104551979944
+    },
+    {
+     "uid": 10,
+     "hotkey": "validator-2",
+     "role": "validator",
+     "stake": 0.2,
+     "tag": "honest",
+     "incentive": 0.0,
+     "dividends": 0.19556458665765045
+    },
+    {
+     "uid": 11,
+     "hotkey": "validator-3",
+     "role": "validator",
+     "stake": 0.1,
+     "tag": "weight_copier",
+     "incentive": 0.0,
+     "dividends": 0.08777407620815131
+    }
+   ],
+   "weights": {
+    "8": {
+     "3": 0.075,
+     "4": 0.2129,
+     "5": 0.0112,
+     "6": 0.2075,
+     "7": 0.4934
+    },
+    "9": {
+     "3": 0.0358,
+     "4": 0.199,
+     "5": 0.0022,
+     "6": 0.1424,
+     "7": 0.6206
+    },
+    "10": {
+     "3": 0.0494,
+     "4": 0.2812,
+     "5": 0.0382,
+     "6": 0.154,
+     "7": 0.4771
+    },
+    "11": {
+     "3": 0.0426,
+     "4": 0.2336,
+     "5": 0.0157,
+     "6": 0.1868,
+     "7": 0.5213
+    }
+   }
+  },
+  {
+   "epoch": 14,
+   "neurons": [
+    {
+     "uid": 0,
+     "hotkey": "miner-random-0",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "random",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 1,
+     "hotkey": "miner-prior-1",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "prior",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 2,
+     "hotkey": "miner-safe_label-2",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "safe_label",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 3,
+     "hotkey": "miner-keyword-3",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "keyword",
+     "incentive": 0.04860053524038735,
+     "dividends": 0.0
+    },
+    {
+     "uid": 4,
+     "hotkey": "miner-learned-4",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "learned",
+     "incentive": 0.2271261509880102,
+     "dividends": 0.0
+    },
+    {
+     "uid": 5,
+     "hotkey": "miner-oracle_0.60-5",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "oracle_0.60",
+     "incentive": 0.009232092874157018,
+     "dividends": 0.0
+    },
+    {
+     "uid": 6,
+     "hotkey": "miner-oracle_0.80-6",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "oracle_0.80",
+     "incentive": 0.1816389208833011,
+     "dividends": 0.0
+    },
+    {
+     "uid": 7,
+     "hotkey": "miner-oracle_0.95-7",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "oracle_0.95",
+     "incentive": 0.5334023000141443,
+     "dividends": 0.0
+    },
+    {
+     "uid": 8,
+     "hotkey": "validator-0",
+     "role": "validator",
+     "stake": 0.4,
+     "tag": "honest",
+     "incentive": 0.0,
+     "dividends": 0.4203896553510168
+    },
+    {
+     "uid": 9,
+     "hotkey": "validator-1",
+     "role": "validator",
+     "stake": 0.3,
+     "tag": "honest",
+     "incentive": 0.0,
+     "dividends": 0.2944060044310045
+    },
+    {
+     "uid": 10,
+     "hotkey": "validator-2",
+     "role": "validator",
+     "stake": 0.2,
+     "tag": "honest",
+     "incentive": 0.0,
+     "dividends": 0.19591825796471157
+    },
+    {
+     "uid": 11,
+     "hotkey": "validator-3",
+     "role": "validator",
+     "stake": 0.1,
+     "tag": "weight_copier",
+     "incentive": 0.0,
+     "dividends": 0.08928608225326704
+    }
+   ],
+   "weights": {
+    "8": {
+     "3": 0.0903,
+     "4": 0.1907,
+     "5": 0.019,
+     "6": 0.2102,
+     "7": 0.4899
+    },
+    "9": {
+     "3": 0.0279,
+     "4": 0.1825,
+     "5": 0.0031,
+     "6": 0.1815,
+     "7": 0.605
+    },
+    "10": {
+     "3": 0.0552,
+     "4": 0.2376,
+     "5": 0.0128,
+     "6": 0.1911,
+     "7": 0.5033
+    },
+    "11": {
+     "3": 0.0562,
+     "4": 0.2234,
+     "5": 0.0142,
+     "6": 0.1739,
+     "7": 0.5322
+    }
+   }
+  },
+  {
+   "epoch": 15,
+   "neurons": [
+    {
+     "uid": 0,
+     "hotkey": "miner-random-0",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "random",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 1,
+     "hotkey": "miner-prior-1",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "prior",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 2,
+     "hotkey": "miner-safe_label-2",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "safe_label",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 3,
+     "hotkey": "miner-keyword-3",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "keyword",
+     "incentive": 0.051036262770483565,
+     "dividends": 0.0
+    },
+    {
+     "uid": 4,
+     "hotkey": "miner-learned-4",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "learned",
+     "incentive": 0.20223193267865583,
+     "dividends": 0.0
+    },
+    {
+     "uid": 5,
+     "hotkey": "miner-oracle_0.60-5",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "oracle_0.60",
+     "incentive": 0.01137446014248274,
+     "dividends": 0.0
+    },
+    {
+     "uid": 6,
+     "hotkey": "miner-oracle_0.80-6",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "oracle_0.80",
+     "incentive": 0.2003896382238905,
+     "dividends": 0.0
+    },
+    {
+     "uid": 7,
+     "hotkey": "miner-oracle_0.95-7",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "oracle_0.95",
+     "incentive": 0.5349677061844874,
+     "dividends": 0.0
+    },
+    {
+     "uid": 8,
+     "hotkey": "validator-0",
+     "role": "validator",
+     "stake": 0.4,
+     "tag": "honest",
+     "incentive": 0.0,
+     "dividends": 0.4194065832192326
+    },
+    {
+     "uid": 9,
+     "hotkey": "validator-1",
+     "role": "validator",
+     "stake": 0.3,
+     "tag": "honest",
+     "incentive": 0.0,
+     "dividends": 0.2930042920609796
+    },
+    {
+     "uid": 10,
+     "hotkey": "validator-2",
+     "role": "validator",
+     "stake": 0.2,
+     "tag": "honest",
+     "incentive": 0.0,
+     "dividends": 0.19683386528935756
+    },
+    {
+     "uid": 11,
+     "hotkey": "validator-3",
+     "role": "validator",
+     "stake": 0.1,
+     "tag": "weight_copier",
+     "incentive": 0.0,
+     "dividends": 0.09075525943043025
+    }
+   ],
+   "weights": {
+    "8": {
+     "3": 0.0811,
+     "4": 0.2615,
+     "5": 0.0093,
+     "6": 0.1673,
+     "7": 0.4807
+    },
+    "9": {
+     "3": 0.041,
+     "4": 0.1821,
+     "5": 0.0263,
+     "6": 0.2209,
+     "7": 0.5296
+    },
+    "10": {
+     "3": 0.0514,
+     "4": 0.1929,
+     "5": 0.0111,
+     "6": 0.2279,
+     "7": 0.5168
+    },
+    "11": {
+     "3": 0.0617,
+     "4": 0.1984,
+     "5": 0.0123,
+     "6": 0.1964,
+     "7": 0.5312
+    }
+   }
+  },
+  {
+   "epoch": 16,
+   "neurons": [
+    {
+     "uid": 0,
+     "hotkey": "miner-random-0",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "random",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 1,
+     "hotkey": "miner-prior-1",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "prior",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 2,
+     "hotkey": "miner-safe_label-2",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "safe_label",
+     "incentive": 0.0,
+     "dividends": 0.0
+    },
+    {
+     "uid": 3,
+     "hotkey": "miner-keyword-3",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "keyword",
+     "incentive": 0.055899856287672106,
+     "dividends": 0.0
+    },
+    {
+     "uid": 4,
+     "hotkey": "miner-learned-4",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "learned",
+     "incentive": 0.2013592351556602,
+     "dividends": 0.0
+    },
+    {
+     "uid": 5,
+     "hotkey": "miner-oracle_0.60-5",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "oracle_0.60",
+     "incentive": 0.010857270250616701,
+     "dividends": 0.0
+    },
+    {
+     "uid": 6,
+     "hotkey": "miner-oracle_0.80-6",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "oracle_0.80",
+     "incentive": 0.20614024473590245,
+     "dividends": 0.0
+    },
+    {
+     "uid": 7,
+     "hotkey": "miner-oracle_0.95-7",
+     "role": "miner",
+     "stake": 0.0,
+     "tag": "oracle_0.95",
+     "incentive": 0.5257433935701485,
+     "dividends": 0.0
+    },
+    {
+     "uid": 8,
+     "hotkey": "validator-0",
+     "role": "validator",
+     "stake": 0.4,
+     "tag": "honest",
+     "incentive": 0.0,
+     "dividends": 0.41588444659391577
+    },
+    {
+     "uid": 9,
+     "hotkey": "validator-1",
+     "role": "validator",
+     "stake": 0.3,
+     "tag": "honest",
+     "incentive": 0.0,
+     "dividends": 0.29405265365523486
+    },
+    {
+     "uid": 10,
+     "hotkey": "validator-2",
+     "role": "validator",
+     "stake": 0.2,
+     "tag": "honest",
+     "incentive": 0.0,
+     "dividends": 0.197911847090319
+    },
+    {
+     "uid": 11,
+     "hotkey": "validator-3",
+     "role": "validator",
+     "stake": 0.1,
+     "tag": "weight_copier",
+     "incentive": 0.0,
+     "dividends": 0.09215105266053032
+    }
+   ],
+   "weights": {
+    "8": {
+     "3": 0.06,
+     "4": 0.2546,
+     "5": 0.0165,
+     "6": 0.216,
+     "7": 0.4529
+    },
+    "9": {
+     "3": 0.0409,
+     "4": 0.2217,
+     "5": 0.0249,
+     "6": 0.1947,
+     "7": 0.5179
+    },
+    "10": {
+     "3": 0.0343,
+     "4": 0.2228,
+     "5": 0.0059,
+     "6": 0.1801,
+     "7": 0.5569
+    },
+    "11": {
+     "3": 0.0612,
+     "4": 0.2198,
+     "5": 0.0154,
+     "6": 0.1986,
+     "7": 0.5051
+    }
+   }
+  }
+ ],
+ "last_round": {
+  "raw": {
+   "random": 0.5712979862076365,
+   "prior": 0.6826666666666666,
+   "safe_label": 0.5793066666666666,
+   "keyword": 0.7909977471371493,
+   "learned": 0.8528418496690758,
+   "oracle_0.60": 0.743361111111111,
+   "oracle_0.80": 0.8671944444444445,
+   "oracle_0.95": 0.999
+  },
+  "acc": {
+   "random": 0.2916666666666667,
+   "prior": 0.4583333333333333,
+   "safe_label": 0.4583333333333333,
+   "keyword": 0.6666666666666666,
+   "learned": 0.7916666666666666,
+   "oracle_0.60": 0.5833333333333334,
+   "oracle_0.80": 0.8333333333333334,
+   "oracle_0.95": 1.0
+  },
+  "clusters": [],
+  "ref": 0.6826666666666666
+ },
+ "emissions_total": {
+  "random": 0.0,
+  "prior": 0.0,
+  "safe_label": 0.0,
+  "keyword": 0.277499106854029,
+  "learned": 1.4806741630178677,
+  "oracle_0.60": 0.06687052898987601,
+  "oracle_0.80": 1.0078151113325085,
+  "oracle_0.95": 3.3171410898057183,
+  "honest#8": 2.6600538642442606,
+  "honest#9": 1.8097711332957962,
+  "honest#10": 1.2038680754777633,
+  "weight_copier#11": 0.47630692698217886
+ }
+}

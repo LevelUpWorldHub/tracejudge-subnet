@@ -1,0 +1,21 @@
+{
+ "version": "1.0.0",
+ "generated_utc": "2026-12-04T21:17:10+00:00",
+ "python": "3.13.5",
+ "numpy": "2.5.5",
+ "quick": false,
+ "timing_s": {
+  "dataset": 0.3,
+  "miner_quality": 7.3,
+  "field": 37.0,
+  "copying": 29.9,
+  "sybil": 100.2,
+  "twins": 19.1,
+  "memorization": 122.5,
+  "weight_copying": 76.0,
+  "collusion": 19.5,
+  "proper_scoring": 0.0,
+  "localnet_trace": 4.5
+ },
+ "label": "SIMULATED: synthetic trajectories + local pure-python chain; no testnet, no TAO, no wallets, no LLM/API calls"
+}
