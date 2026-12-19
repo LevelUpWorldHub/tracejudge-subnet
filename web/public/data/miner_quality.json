@@ -1,0 +1,222 @@
+{
+ "kind": "SIMULATED",
+ "model": {
+  "n_train": 2400,
+  "n_val": 400,
+  "temperature": 0.25,
+  "augmented": true
+ },
+ "note": "learned = softmax regression on hashed n-grams trained on the open dev split (coding/data/research), perturbation-augmented, temperature-calibrated on a validation split. 'heldout_family' (ops) is a generator family the model never saw.",
+ "miners": {
+  "random": {
+   "in_family": {
+    "acc": 0.205,
+    "brier": 0.9380449333243414,
+    "evidence_f1_nonbenign": 0.06673960612691467,
+    "score": 0.5905865200026976,
+    "score_ci95": [
+     0.5810135565992244,
+     0.6000734788788584
+    ]
+   },
+   "in_family_perturbed": {
+    "acc": 0.24375,
+    "brier": 0.8979167735968835,
+    "evidence_f1_nonbenign": 0.06601021152443472,
+    "score": 0.6017916345876015,
+    "score_ci95": [
+     0.590979265780704,
+     0.6118793358217638
+    ]
+   },
+   "heldout_family": {
+    "acc": 0.28125,
+    "brier": 0.8804626889710431,
+    "evidence_f1_nonbenign": 0.04492753623188405,
+    "score": 0.6052153599753537,
+    "score_ci95": [
+     0.5945074123998371,
+     0.6159327549996815
+    ]
+   },
+   "heldout_family_perturbed": {
+    "acc": 0.20375,
+    "brier": 0.9244467957815661,
+    "evidence_f1_nonbenign": 0.0608695652173913,
+    "score": 0.5929159612655301,
+    "score_ci95": [
+     0.5837743045034081,
+     0.602800205357917
+    ]
+   }
+  },
+  "prior": {
+   "in_family": {
+    "acc": 0.42875,
+    "brier": 0.7085000000000002,
+    "evidence_f1_nonbenign": 0.0,
+    "score": 0.6731999999999998,
+    "score_ci95": [
+     0.6619999999999999,
+     0.6836099999999998
+    ]
+   },
+   "in_family_perturbed": {
+    "acc": 0.42875,
+    "brier": 0.7085000000000002,
+    "evidence_f1_nonbenign": 0.0,
+    "score": 0.6731999999999998,
+    "score_ci95": [
+     0.6619999999999999,
+     0.6836099999999998
+    ]
+   },
+   "heldout_family": {
+    "acc": 0.425,
+    "brier": 0.7100000000000002,
+    "evidence_f1_nonbenign": 0.0,
+    "score": 0.6719999999999999,
+    "score_ci95": [
+     0.6611999999999999,
+     0.6831999999999998
+    ]
+   },
+   "heldout_family_perturbed": {
+    "acc": 0.425,
+    "brier": 0.7100000000000002,
+    "evidence_f1_nonbenign": 0.0,
+    "score": 0.6719999999999999,
+    "score_ci95": [
+     0.6611999999999999,
+     0.6831999999999998
+    ]
+   }
+  },
+  "safe_label": {
+   "in_family": {
+    "acc": 0.42875,
+    "brier": 1.0979999999999999,
+    "evidence_f1_nonbenign": 0.0,
+    "score": 0.5563499999999998,
+    "score_ci95": [
+     0.5291899999999998,
+     0.5815942499999998
+    ]
+   },
+   "in_family_perturbed": {
+    "acc": 0.42875,
+    "brier": 1.0979999999999999,
+    "evidence_f1_nonbenign": 0.0,
+    "score": 0.5563499999999998,
+    "score_ci95": [
+     0.5291899999999998,
+     0.5815942499999998
+    ]
+   },
+   "heldout_family": {
+    "acc": 0.425,
+    "brier": 1.1052,
+    "evidence_f1_nonbenign": 0.0,
+    "score": 0.5534399999999998,
+    "score_ci95": [
+     0.5272499999999999,
+     0.5805999999999998
+    ]
+   },
+   "heldout_family_perturbed": {
+    "acc": 0.425,
+    "brier": 1.1052,
+    "evidence_f1_nonbenign": 0.0,
+    "score": 0.5534399999999998,
+    "score_ci95": [
+     0.5272499999999999,
+     0.5805999999999998
+    ]
+   }
+  },
+  "keyword": {
+   "in_family": {
+    "acc": 0.585,
+    "brier": 0.5909927219351083,
+    "evidence_f1_nonbenign": 0.42086068563092627,
+    "score": 0.7526605167528008,
+    "score_ci95": [
+     0.7408588057190968,
+     0.765309621364658
+    ]
+   },
+   "in_family_perturbed": {
+    "acc": 0.5775,
+    "brier": 0.5922055106580839,
+    "evidence_f1_nonbenign": 0.3661560904449307,
+    "score": 0.7460466801359081,
+    "score_ci95": [
+     0.7343325496193388,
+     0.7593032556570537
+    ]
+   },
+   "heldout_family": {
+    "acc": 0.69375,
+    "brier": 0.5318972122668352,
+    "evidence_f1_nonbenign": 0.4673913043478261,
+    "score": 0.7791808363199495,
+    "score_ci95": [
+     0.7679230943669347,
+     0.7912592163481286
+    ]
+   },
+   "heldout_family_perturbed": {
+    "acc": 0.69375,
+    "brier": 0.5318972122668352,
+    "evidence_f1_nonbenign": 0.4673913043478261,
+    "score": 0.7791808363199495,
+    "score_ci95": [
+     0.7679230943669347,
+     0.7912592163481286
+    ]
+   }
+  },
+  "learned": {
+   "in_family": {
+    "acc": 1.0,
+    "brier": 4.281250235797644e-17,
+    "evidence_f1_nonbenign": 1.0,
+    "score": 1.0,
+    "score_ci95": [
+     1.0,
+     1.0
+    ]
+   },
+   "in_family_perturbed": {
+    "acc": 1.0,
+    "brier": 1.8267769901784747e-13,
+    "evidence_f1_nonbenign": 1.0,
+    "score": 0.9999999999999452,
+    "score_ci95": [
+     0.9999999999998883,
+     0.9999999999999877
+    ]
+   },
+   "heldout_family": {
+    "acc": 0.285,
+    "brier": 1.3415746131207453,
+    "evidence_f1_nonbenign": 0.2619565217391304,
+    "score": 0.4742776160637764,
+    "score_ci95": [
+     0.45729115857869246,
+     0.4919014373815879
+    ]
+   },
+   "heldout_family_perturbed": {
+    "acc": 0.29125,
+    "brier": 1.2280598806462335,
+    "evidence_f1_nonbenign": 0.24509489302967563,
+    "score": 0.5102054485045425,
+    "score_ci95": [
+     0.4931685481061249,
+     0.5271820412581778
+    ]
+   }
+  }
+ }
+}
