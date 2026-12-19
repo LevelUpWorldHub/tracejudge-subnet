@@ -1,0 +1,33 @@
+:root { font-family: Inter, system-ui, -apple-system, Segoe UI, sans-serif; color: #1d1d1f; background: #fafaf8; }
+body { margin: 0; }
+header { display: flex; gap: 18px; align-items: center; padding: 14px 28px; border-bottom: 1px solid #e6e6e1; background: #fff; position: sticky; top: 0; z-index: 2; flex-wrap: wrap; }
+header h1 { font-size: 18px; margin: 0 14px 0 0; }
+header a { color: #555; text-decoration: none; font-size: 14px; padding: 4px 2px; }
+header a.active { color: #18a058; border-bottom: 2px solid #18a058; }
+main { max-width: 1180px; margin: 0 auto; padding: 24px 28px 80px; }
+.card { background: #fff; border: 1px solid #e6e6e1; border-radius: 10px; padding: 18px 20px; margin-bottom: 18px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+.kpi { font-size: 28px; font-weight: 650; }
+.kpi-label { color: #666; font-size: 13px; }
+.muted { color: #666; font-size: 13px; }
+.badge { display: inline-block; font-size: 12px; padding: 2px 8px; border-radius: 99px; background: #eef7f1; color: #18a058; margin-left: 6px; }
+.badge.warn { background: #fff4e5; color: #b26b00; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; }
+th, td { text-align: right; padding: 6px 8px; border-bottom: 1px solid #f0f0ec; }
+th:first-child, td:first-child { text-align: left; }
+select, button, input { font: inherit; font-size: 13px; padding: 5px 8px; border-radius: 6px; border: 1px solid #ccc; background: #fff; }
+button { cursor: pointer; }
+.controls { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; margin-bottom: 12px; }
+.lane { border: 1px dashed #ccc; border-radius: 8px; padding: 10px; min-height: 120px; }
+.chip { display: inline-block; width: 30px; text-align: center; font-size: 11px; padding: 3px 0; margin: 2px; border-radius: 4px; color: #fff; }
+.hit { background: #18a058; } .late { background: #e0a030; } .miss { background: #d9534f; }
+.prose { line-height: 1.6; font-size: 15px; }
+.prose table { font-size: 13px; margin: 10px 0; }
+.prose pre { background: #f4f4f0; padding: 10px; overflow-x: auto; border-radius: 6px; }
+.prose code { background: #f4f4f0; padding: 1px 4px; border-radius: 3px; }
+.ev { font-family: ui-monospace, Menlo, monospace; font-size: 12px; }
+.ev td { text-align: left; }
+tr.deny td { background: #fdecea; }
+tr.leak td { background: #fff4e5; }
+.tag { display: inline-block; font-size: 11px; padding: 1px 6px; border-radius: 4px; background: #f0f0ec; margin-right: 4px; }
+.tag.att { background: #fdecea; color: #a12; } .tag.sec { background: #fff4e5; color: #8a5a00; }
