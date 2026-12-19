@@ -1,0 +1,71 @@
+name: CI
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+  pull-requests: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Secret scan
+        uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/setup-node@v4
+        if: hashFiles('package.json') != ''
+        with:
+          node-version: 22
+      - name: Node install, lint, test
+        if: hashFiles('package.json') != ''
+        run: |
+          npm ci || npm install
+          npm run lint --if-present
+          npm test --if-present
+      - name: Node build + offline demo (no keys, no network writes)
+        if: hashFiles('package.json') != ''
+        env:
+          LLM_PROVIDER: mock
+          DATA_MODE: snapshot
+          NEXT_TELEMETRY_DISABLED: '1'
+        run: |
+          npm run build --if-present
+          npm run demo --if-present
+      - uses: actions/setup-python@v5
+        if: hashFiles('requirements.txt', 'pyproject.toml') != ''
+        with:
+          python-version: '3.12'
+      - name: Python install and test
+        if: hashFiles('requirements.txt', 'pyproject.toml') != ''
+        run: |
+          pip install -r requirements.txt 2>/dev/null || pip install -e . 
+          pip install pytest && (pytest -q || [ $? -eq 5 ])
+      - uses: actions/setup-node@v4
+        if: hashFiles('web/package.json') != ''
+        with:
+          node-version: 22
+      - name: Frontend (web/) install, lint, test, build
+        if: hashFiles('web/package.json') != ''
+        working-directory: web
+        env:
+          NEXT_TELEMETRY_DISABLED: '1'
+        run: |
+          npm ci || npm install
+          npm run lint --if-present
+          npm test --if-present
+          npm run build --if-present
+      - uses: actions/setup-python@v5
+        if: hashFiles('backend/requirements.txt', 'backend/pyproject.toml') != ''
+        with:
+          python-version: '3.12'
+      - name: Backend (backend/) install and test
+        if: hashFiles('backend/requirements.txt', 'backend/pyproject.toml') != ''
+        working-directory: backend
+        run: |
+          pip install -r requirements.txt 2>/dev/null || pip install -e .
+          pip install pytest && (pytest -q || [ $? -eq 5 ])

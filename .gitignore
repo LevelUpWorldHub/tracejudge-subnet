@@ -1,0 +1,19 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+dist/
+__pycache__/
+.venv/
+.pytest_cache/
+*.tsbuildinfo
+.vercel
+*.log
+# local runtime artifacts (regenerate with `make reproduce`)
+/runs/
+backend/build/
+*.so
+*.o
+
